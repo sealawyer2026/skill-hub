@@ -1,0 +1,6 @@
+{"platform":"taptap","rule_id":"TT-01","severity":"high","category":"名称","rule":"游戏名不能影射现实（如'合成开朝'影射华夏王朝）","fix":"用架空/抽象名：文明合成纪元/部落合成志","source":"1117686 驳回实锤"}
+{"platform":"taptap","rule_id":"TT-02","severity":"medium","category":"素材","rule":"16:9 宣传图只能有游戏名，不能有宣传语/操作提示文字","fix":"文字合成到游戏名卡片内或删除","source":"1117686 驳回实锤"}
+{"platform":"taptap","rule_id":"TT-03","severity":"high","category":"状态","rule":"小游戏三种发布状态：敬请期待（不能玩）/预约/正式上线试玩版（需资质过审）","fix":"资质+AI声明+适龄全部过审后才能切试玩版","source":"12-15 五款游戏停敬请期待12天"}
+{"platform":"taptap","rule_id":"TT-04","severity":"high","category":"绑定","rule":"线上 main 槽位绑定的包≠最新上传的包——换绑必须显式 select-package","fix":"上线后核对 package_id 与预期包一致（解 zip 看字节数）","source":"12-15 绑错内联包12天"}
+{"platform":"taptap","rule_id":"TT-05","severity":"medium","category":"包体","rule":"验包必须解 zip 看 index.html 字节数（内联≈1.19MB/外链≈4.5KB+引擎文件），文件名不可信","fix":"自动化校验脚本内置","source":"同目录同名不同内容的包实测"}
+{"platform":"taptap","rule_id":"TT-06","severity":"medium","category":"额度","rule":"滚动 168h 最多首发 3 款/24h 最多 1 款（422 quota）","fix":"多游戏分批排期，422 后等待窗口","source":"12-03 贪吃蛇 422 实测"}

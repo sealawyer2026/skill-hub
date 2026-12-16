@@ -1,0 +1,3 @@
+{"platform":"kuaishou","rule_id":"KS-01","severity":"high","category":"内容","rule":"理财/银行/亏损题材命中金融风控：情绪钩子词（凭什么/竟然）+具体金额对比=高危","fix":"标题改中性表述，金额模糊化，去情绪词","source":"EP176 被罚仅自见实测"}
+{"platform":"kuaishou","rule_id":"KS-02","severity":"medium","category":"类目","rule":"互动内容上线后挂载短视频必须在手机 APP 发布页操作，PC 后台无入口","fix":"录屏素材+APP 操作预留","source":"12-16 勘察"}
+{"platform":"kuaishou","rule_id":"KS-03","severity":"medium","category":"流程","rule":"互动内容'已上线'后无错误诊断入口，可玩性必须真机验证","fix":"每次上线后扫码测试一轮","source":"12-15 快手自查"}

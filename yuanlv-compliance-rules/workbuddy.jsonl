@@ -1,0 +1,12 @@
+{"platform":"workbuddy","rule_id":"WB-01","severity":"high","category":"名称","rule":"display_name 在同类型资产中必须唯一（含被驳回/下架的资产占用名）","fix":"改名用全新词组，避开历史占用；平台驳回时会提示'已被使用'","source":"11-26 实测：像素游戏机名被驳回版占用，重传失败"}
+{"platform":"workbuddy","rule_id":"WB-02","severity":"high","category":"版本","rule":"zip 内 SKILL.md 的 version 必须大于平台记录的最新版本","fix":"上传前递增版本号；平台报'必须大于当前最新版本'即此因","source":"12-16 实测：1.0.1 重传被拒"}
+{"platform":"workbuddy","rule_id":"WB-03","severity":"high","category":"name","rule":"zip 内 SKILL.md 的 name 是资产唯一标识，重新提交时不可修改","fix":"name 与平台记录一致；要改名走全新 create","source":"12-16 实测：name 改动报唯一标识错误"}
+{"platform":"workbuddy","rule_id":"WB-04","severity":"high","category":"类目","rule":"游戏/娱乐类目需要营业执照经营范围含'互联网游戏服务'或'动漫游戏开发'","fix":"无此经营范围：改选'内容创作+工具-信息查询'或先工商变更","source":"12-16 三连驳回实锤"}
+{"platform":"workbuddy","rule_id":"WB-05","severity":"high","category":"流程","rule":"驳回资产的'重新提交'会继承旧类目组合（含无法删除的类目），改类目必须走全新 create","fix":"全新 create + 全新 name + 新版本号，类目从零选","source":"12-16 实测：电子娱乐服务类目无删除入口"}
+{"platform":"workbuddy","rule_id":"WB-06","severity":"medium","category":"包体","rule":"zip 解压后总大小 ≤ 3MB","fix":"多游戏共享一份引擎文件（根目录 phaser + ../ 相对引用）","source":"12-16 实测：4游戏独立引擎解压3.5MB被拒，共享后1.2MB通过"}
+{"platform":"workbuddy","rule_id":"WB-07","severity":"medium","category":"简介","rule":"游戏简介与'开发者的话'不能完全一致","fix":"两处各写各的角度：简介=玩法卖点，开发者的话=团队自述","source":"analyze-status AUDIT_STORAGE_ONLY 警告"}
+{"platform":"workbuddy","rule_id":"WB-08","severity":"medium","category":"资质","rule":"AI 接入声明/适龄分级：保存后必须手动提交审核，不自动","fix":"qualification submit 逐项提审","source":"12-15/16 TapTap+WB 实测"}
+{"platform":"workbuddy","rule_id":"WB-09","severity":"medium","category":"会话","rule":"上传会话会被平台回收（'目前未上传代码包'）——重传 zip→填表→提交必须同一会话跑完","fix":"不要跨天/跨会话分步操作","source":"11-26 实测"}
+{"platform":"workbuddy","rule_id":"WB-10","severity":"high","category":"状态","rule":"平台'已上线/过审'≠玩家可玩（状态可能是敬请期待/绑定包可能错误）","fix":"上线后必须真机实测：状态页确认+扫码试玩","source":"12-15 TapTap 敬请期待挂12天+绑错包双坑"}
+{"platform":"workbuddy","rule_id":"WB-11","severity":"medium","category":"包体","rule":"HTML 游戏必须外链引擎（index.html + engine.js 分离），内联单文件在 runtime 白屏","fix":"index.html ≤10KB + 引擎同级 ./ 相对引用","source":"11-28 实证：内联 1.2MB runtime 玩不了"}
+{"platform":"workbuddy","rule_id":"WB-12","severity":"high","category":"渲染","rule":"Phaser.AUTO 在低配安卓 WebView 白屏（WebGL driver bug）","fix":"统一 Phaser.CANVAS","source":"12-15 快手+TapTap 双平台症状一致"}
